@@ -26,7 +26,7 @@ public class FoodProduct extends Product {
     public void displayProductInfo() {
         System.out.println(toString());
         if (isExpired()) {
-            System.out.println("*** CANH BAO: San pham da het han su dung! ***");
+            System.out.println("San pham da het han su dung!");
         }
     }
     

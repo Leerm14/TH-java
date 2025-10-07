@@ -13,13 +13,6 @@ public class MomoPayment implements PaymentMethod {
         System.out.printf("So dien thoai: %s%n", maskPhoneNumber());
         System.out.printf("Ten tai khoan: %s%n", momoAccountName);
         System.out.printf("So tien: %.0f VND%n", amount);
-        
-        try {
-            Thread.sleep(1500);
-        } catch (InterruptedException e) {
-            Thread.currentThread().interrupt();
-        }
-        
         System.out.println("Thanh toan MoMo thanh cong!");
         System.out.println("Ma giao dich: MOMO" + System.currentTimeMillis() % 1000000);
         return true;

@@ -9,17 +9,9 @@ public class CreditCardPayment implements PaymentMethod {
     
     @Override
     public boolean pay(double amount) {
-        System.out.printf("Dang xu ly thanh toan bang the tin dung...%n");
         System.out.printf("So the: %s%n", maskCardNumber());
         System.out.printf("Chu the: %s%n", cardHolderName);
         System.out.printf("So tien: %.0f VND%n", amount);
-        
-        try {
-            Thread.sleep(1000);
-        } catch (InterruptedException e) {
-            Thread.currentThread().interrupt();
-        }
-        
         System.out.println("Thanh toan bang the tin dung thanh cong!");
         return true;
     }

@@ -25,7 +25,7 @@ public class ProductManager {
     }
     
     public void displayAllProducts() {
-        System.out.println("\n=== DANH SACH SAN PHAM ===");
+        System.out.println("DANH SACH SAN PHAM");
         if (productList.isEmpty()) {
             System.out.println("Chua co san pham nao.");
         } else {
@@ -35,7 +35,6 @@ public class ProductManager {
                 System.out.println();
             }
         }
-        System.out.println("========================");
     }
     
     public List<Product> getAllProducts() {

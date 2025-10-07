@@ -11,17 +11,10 @@ public class BankTransferPayment implements PaymentMethod {
     
     @Override
     public boolean pay(double amount) {
-        System.out.printf("Dang thuc hien chuyen khoan ngan hang...%n");
         System.out.printf("Ngan hang: %s%n", bankName);
         System.out.printf("So tai khoan: %s%n", maskAccountNumber());
         System.out.printf("Chu tai khoan: %s%n", accountHolderName);
         System.out.printf("So tien: %.0f VND%n", amount);
-        try {
-            Thread.sleep(2000);
-        } catch (InterruptedException e) {
-            Thread.currentThread().interrupt();
-        }
-        
         System.out.println("Chuyen khoan thanh cong!");
         System.out.println("Ma giao dich: TXN" + System.currentTimeMillis() % 1000000);
         return true;

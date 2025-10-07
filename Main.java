@@ -4,15 +4,12 @@ public class Main {
     private static ProductManager productManager = new ProductManager();
     
     public static void main(String[] args) {
-        System.out.println("HE THONG QUAN LY THANH TOAN CUA HANG TRUC TUYEN");
-        System.out.println("================================================");
         
         initializeSampleData();
         demoSystem();
     }
     
     private static void initializeSampleData() {
-        System.out.println("Dang khoi tao du lieu mau...\n");
         
         ElectronicProduct laptop = new ElectronicProduct("SP001", "Laptop Dell XPS 13", 25000000, "DELL123456789", 24);
         ElectronicProduct phone = new ElectronicProduct("SP002", "iPhone 14 Pro", 30000000, "IPHONE987654321", 12);
@@ -29,8 +26,6 @@ public class Main {
         productManager.addProduct(bread);
         productManager.addProduct(milk);
         productManager.addProduct(expiredFood);
-        
-        System.out.println("Da khoi tao du lieu mau thanh cong!\n");
     }
     
     private static void demoSystem() {
